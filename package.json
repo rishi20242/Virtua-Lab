@@ -6,7 +6,7 @@
   "description": "Virtual Math Lab — Samacheer Kalvi. Zero-login, 100% client-side.",
   "scripts": {
     "dev": "vite",
-    "build": "tsc -b && vite build",
+    "build": "vite build",
     "preview": "vite preview",
     "typecheck": "tsc --noEmit"
   },
