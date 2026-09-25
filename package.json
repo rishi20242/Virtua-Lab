@@ -1,0 +1,39 @@
+{
+  "name": "3d-virtual-math-lab-tn10",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Virtual Math Lab — Samacheer Kalvi. Zero-login, 100% client-side.",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@react-three/drei": "^10.0.8",
+    "@react-three/fiber": "^9.1.2",
+    "katex": "^0.16.11",
+    "lucide-react": "^0.454.0",
+    "lz-string": "^1.5.0",
+    "mathjs": "^13.2.3",
+    "perfect-freehand": "^1.2.2",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "three": "^0.170.0",
+    "zundo": "^2.2.2",
+    "zustand": "^5.0.2"
+  },
+  "devDependencies": {
+    "@types/lz-string": "^1.5.0",
+    "@types/react": "^19.0.2",
+    "@types/react-dom": "^19.0.2",
+    "@types/three": "^0.170.0",
+    "@vitejs/plugin-react": "^4.3.4",
+    "autoprefixer": "^10.4.20",
+    "postcss": "^8.4.49",
+    "tailwindcss": "^3.4.16",
+    "typescript": "~5.6.3",
+    "vite": "^6.0.3"
+  }
+}

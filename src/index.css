@@ -1,0 +1,62 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html,
+body,
+#root {
+  height: 100%;
+  height: 100dvh;
+  margin: 0;
+  background: #ffffff;
+  color: #0f172a;
+  font-family: 'Inter', system-ui, sans-serif;
+}
+
+/* Lock body scroll on mobile — the workspace manages its own overflow */
+body {
+  overscroll-behavior-y: none;
+}
+
+/* ---------------------------------------------------------------------------
+ * Panel readability boost — larger text in header + side panels at 100%
+ * browser zoom. Scoped to .panel-boost containers (never the 3D canvas
+ * labels). Absolute sizes: no compounding on nested elements.
+ * ------------------------------------------------------------------------- */
+.panel-boost .text-\[10px\] { font-size: 11.5px; }
+.panel-boost .text-\[10\.5px\] { font-size: 12px; }
+.panel-boost .text-\[11px\] { font-size: 12.5px; }
+.panel-boost .text-\[11\.5px\] { font-size: 13px; }
+.panel-boost .text-\[12px\] { font-size: 13.5px; }
+.panel-boost .text-\[12\.5px\] { font-size: 14px; }
+.panel-boost .text-\[13px\] { font-size: 14.5px; }
+.panel-boost .text-\[13\.5px\] { font-size: 15px; }
+.panel-boost .text-\[14px\] { font-size: 15.5px; }
+.panel-boost .text-\[14\.5px\] { font-size: 16px; }
+.panel-boost .text-\[15px\] { font-size: 16.5px; }
+.panel-boost .text-\[16px\] { font-size: 17.5px; }
+.panel-boost .text-\[17px\] { font-size: 18.5px; }
+.panel-boost .text-\[22px\] { font-size: 25px; }
+.panel-boost .text-xs { font-size: 13px; }
+.panel-boost .katex { font-size: 1.12em; }
+
+/* Thin scrollbars for side panels */
+.nice-scroll::-webkit-scrollbar {
+  width: 8px;
+}
+.nice-scroll::-webkit-scrollbar-thumb {
+  background: #fed7aa;
+  border-radius: 8px;
+}
+.nice-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+/* KaTeX in light theme — keep black text */
+.katex {
+  color: #0f172a;
+}
+
+input[type='range'] {
+  accent-color: #f97316;
+}
