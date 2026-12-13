@@ -12,7 +12,7 @@
 [![CI](https://github.com/rishi20242/Virtua-Lab/actions/workflows/ci.yml/badge.svg)](https://github.com/rishi20242/Virtua-Lab/actions/workflows/ci.yml)
 ![PRs welcome](https://img.shields.io/badge/PRs-welcome-16A34A)
 
-[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https://github.com/rishi20242/Virtua-Lab)
+CHECK OUT THIS LINK FOR THE OVERVIEW OF THE PARTIALLY DEVELPED PROJECT [https://virtua-lab.vercel.app/]
 
 ![Virtual Math Lab landing page](docs/images/landing.png)
 
