@@ -47,3 +47,15 @@ check-*.cjs
 *.tsbuildinfo
 node_modules/.vite/
 node_modules/.cache/
+.vite/
+.eslintcache
+
+# Test / coverage output
+coverage/
+playwright-report/
+test-results/
+.nyc_output/
+
+# Deployment
+.vercel/
+.netlify/
