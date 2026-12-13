@@ -1,0 +1,55 @@
+name: Feature or lab request
+description: Propose a new lab, a pedagogy improvement, or platform work
+title: "[idea]: "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Big changes start as an issue so two people do not build the same thing.
+        Read [`docs/ROADMAP.md`](../blob/main/docs/ROADMAP.md) first — the idea may already be planned.
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: What learning problem does this solve?
+      description: Describe the student's confusion, not the feature. "Students think a parabola is a function because it 'looks like one'" beats "add more animations".
+    validations:
+      required: true
+
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed approach
+      description: What should the student be able to do? Which chapter and sub-concept?
+    validations:
+      required: true
+
+  - type: dropdown
+    id: scope
+    attributes:
+      label: Scope
+      options:
+        - New virtual lab
+        - Improvement to an existing lab
+        - Pedagogy / Concept Intro
+        - Platform (accounts, LMS, classroom)
+        - Accessibility / i18n
+        - Tooling / infrastructure
+    validations:
+      required: true
+
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: contribution
+    attributes:
+      label: Contribution
+      options:
+        - label: I would like to implement this myself (a maintainer will guide the design)
+          required: false

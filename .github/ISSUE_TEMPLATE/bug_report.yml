@@ -1,0 +1,61 @@
+name: Bug report
+description: Something broke, froze, or showed the wrong mathematics
+title: "[bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting. A **share link** is the fastest reproduction — the Share button puts the
+        entire scene into the URL. Please do not paste student names or school-identifying screenshots.
+
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: What did you expect, and what actually happened?
+      placeholder: |
+        Expected: the vertical line reports "not a function" when it hits the circle twice.
+        Actual: it says "passes" at x = -4.8.
+    validations:
+      required: true
+
+  - type: input
+    id: share-link
+    attributes:
+      label: Share link
+      description: Copy it from the Share button. It contains the compressed scene.
+      placeholder: https://…/#lab/ch1.6&share=…
+    validations:
+      required: false
+
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - A specific lab (name it below)
+        - Whiteboard
+        - Share links / hydration
+        - Layout, mobile, resizing
+        - Build, tooling, CI
+        - Other
+    validations:
+      required: true
+
+  - type: input
+    id: device
+    attributes:
+      label: Device, OS and browser
+      placeholder: Windows 11 · Chrome 131 · desktop
+    validations:
+      required: true
+
+  - type: textarea
+    id: console
+    attributes:
+      label: Console errors (optional)
+      description: DevTools → Console. Copy the message, not a screenshot of it.
+      render: shell
+    validations:
+      required: false
